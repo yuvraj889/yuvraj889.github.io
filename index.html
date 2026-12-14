@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Yuvraj Zandawala — UGC creator, content creator and brand collaborations from Surat, India.">
+  <title>Yuvraj Zandawala | Creator & Collaborations</title>
+  <style>
+    :root { --bg:#f5f3ef; --ink:#171717; --muted:#77736d; --line:#dedbd5; --white:#fff; --accent:#c7a77a; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, "Helvetica Neue", Arial, sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(100% - 40px, 980px); margin:auto; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:25px 0; border-bottom:1px solid var(--line); }
+    .wordmark { font-size:13px; letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
+    .availability { font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+    .availability:before { content:""; display:inline-block; width:7px; height:7px; background:#6d9476; border-radius:50%; margin:0 9px 1px 0; }
+    .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:54px; align-items:center; padding:76px 0 70px; }
+    .eyebrow { color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase; }
+    h1 { font-family:Georgia, "Times New Roman", serif; font-weight:400; font-size:clamp(48px,8vw,88px); line-height:.98; letter-spacing:-.055em; margin:20px 0 22px; }
+    h1 em { color:#9a8061; font-weight:400; }
+    .intro { color:#625e58; font-size:16px; line-height:1.8; max-width:490px; }
+    .actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:30px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 20px; border:1px solid var(--ink); font-size:11px; letter-spacing:.12em; text-transform:uppercase; transition:.2s; }
+    .btn.primary { background:var(--ink); color:white; }
+    .btn:hover { transform:translateY(-2px); }
+    .portrait { aspect-ratio:4/5; background:linear-gradient(145deg,#d9d2c7,#b6aa9b); position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+    .portrait .placeholder { text-align:center; padding:25px; color:#514b44; }
+    .portrait strong { display:block; font-family:Georgia,serif; font-size:34px; font-weight:400; margin-bottom:8px; }
+    .portrait span { font-size:10px; line-height:1.7; letter-spacing:.16em; text-transform:uppercase; }
+    .portrait:after { content:""; position:absolute; inset:14px; border:1px solid rgba(255,255,255,.5); pointer-events:none; }
+    .meta { display:flex; gap:24px; flex-wrap:wrap; margin-top:28px; color:var(--muted); font-size:11px; letter-spacing:.1em; text-transform:uppercase; }
+    section { padding:64px 0; border-top:1px solid var(--line); }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:20px; margin-bottom:30px; }
+    h2 { font-family:Georgia,serif; font-size:clamp(34px,5vw,52px); font-weight:400; letter-spacing:-.04em; margin:10px 0 0; }
+    .section-note { color:var(--muted); font-size:13px; line-height:1.7; max-width:330px; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .tile { background:#eae7e1; padding:27px; min-height:175px; display:flex; flex-direction:column; justify-content:space-between; }
+    .tile:nth-child(2) { background:#e4e0d8; }
+    .tile:nth-child(3) { background:#e8e5df; }
+    .tile:nth-child(4) { background:#dedbd4; }
+    .tile .num { color:#938a7e; font-size:11px; letter-spacing:.15em; }
+    .tile h3 { font-family:Georgia,serif; font-weight:400; font-size:29px; margin:22px 0 8px; }
+    .tile p { color:#716c65; font-size:13px; line-height:1.65; margin:0; }
+    .collab { background:#171717; color:#f7f5f1; padding:42px; display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
+    .collab h2 { font-size:clamp(34px,5vw,50px); }
+    .collab p { color:#c2beb7; font-size:14px; line-height:1.8; max-width:520px; }
+    .collab .btn { border-color:#f7f5f1; color:#f7f5f1; white-space:nowrap; }
+    .socials { display:flex; flex-wrap:wrap; gap:10px; }
+    .socials a { border:1px solid var(--line); padding:16px 19px; font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+    footer { padding:28px 0 38px; display:flex; justify-content:space-between; gap:20px; color:var(--muted); font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+    @media(max-width:700px) {
+      .wrap { width:min(100% - 32px, 560px); }
+      header { padding:20px 0; }
+      .hero { grid-template-columns:1fr; gap:32px; padding:54px 0; }
+      .portrait { order:-1; aspect-ratio:5/4; }
+      .section-head { display:block; }
+      .section-note { margin-top:14px; }
+      .grid { grid-template-columns:1fr; }
+      .tile { min-height:150px; }
+      .collab { grid-template-columns:1fr; padding:30px 24px; }
+      footer { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="wordmark" href="#">Yuvraj Zandawala</a>
+      <div class="availability">Open to collaborations</div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Creator · UGC · Lifestyle</div>
+          <h1>Stories that<br><em>connect.</em></h1>
+          <p class="intro">I'm Yuvraj — a content creator focused on meaningful stories, brand experiences and the little moments worth sharing. Based in Surat, India.</p>
+          <div class="actions">
+            <!-- Replace the Instagram URL below with your exact profile link. -->
+            <a class="btn primary" href="https://www.instagram.com/___.u.v.___/" target="_blank" rel="noopener">View Instagram ↗</a>
+            <a class="btn" href="#contact">Work with me</a>
+          </div>
+          <div class="meta"><span>Surat, India</span><span>UGC & Brand Partnerships</span></div>
+        </div>
+        <div class="portrait">
+          <img src="profile.jpg" alt="Yuvraj Zandawala" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;">
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="section-head">
+          <div><div class="eyebrow">A little about me</div><h2>Creating with purpose.</h2></div>
+          <p class="section-note">I collaborate with brands to create relatable content and share experiences that feel genuine, thoughtful and memorable.</p>
+        </div>
+        <div class="grid">
+          <article class="tile"><span class="num">01 / CONTENT</span><div><h3>UGC & Content</h3><p>Authentic short-form videos, product stories and creative concepts.</p></div></article>
+          <article class="tile"><span class="num">02 / PARTNERSHIPS</span><div><h3>Brand Collaborations</h3><p>Paid campaigns, UGC projects, barter partnerships and long-term relationships.</p></div></article>
+          <article class="tile"><span class="num">03 / LIFESTYLE</span><div><h3>Couple & Lifestyle</h3><p>Everyday moments, experiences and stories made to connect.</p></div></article>
+          <article class="tile"><span class="num">04 / TRAVEL</span><div><h3>Travel & Experiences</h3><p>Hotels, resorts, cafés, destinations and memorable stays.</p></div></article>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <div class="section-head">
+          <div><div class="eyebrow">Selected work</div><h2>Content & experiences.</h2></div>
+          <p class="section-note">Add links to your best reels, UGC examples, campaign work and travel features here.</p>
+        </div>
+        <div class="grid">
+          <article class="tile"><span class="num">FEATURE 01</span><div><h3>UGC Portfolio</h3><p>Insert your strongest product or brand videos.</p></div></article>
+          <article class="tile"><span class="num">FEATURE 02</span><div><h3>Travel Stories</h3><p>Showcase stays, destinations and experiences.</p></div></article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="collab">
+          <div>
+            <div class="eyebrow" style="color:#b8a58c">Let's work together</div>
+            <h2>Have a story in mind?</h2>
+            <p>I'm open to thoughtful brand partnerships, UGC projects and creative collaborations. Get in touch to discuss an idea.</p>
+          </div>
+          <!-- Replace this placeholder email address with your business email. -->
+          <a class="btn" href="mailto:Yuvrajzandawala889@gmail.com">Email for enquiries ↗</a>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head"><div><div class="eyebrow">Find me online</div><h2>Let's connect.</h2></div></div>
+        <div class="socials">
+          <!-- Replace these placeholder links with your real profile URLs. -->
+          <a href="https://www.instagram.com/___.u.v.___/" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://wa.me/918780310812" target="_blank" rel="noopener">WhatsApp ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 Yuvraj Zandawala</span><span>Made to connect · Surat, India</span></footer>
+  </div>
+</body>
+</html>
